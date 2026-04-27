@@ -1,0 +1,6 @@
+@ProofCare.Api_HostAddress = http://localhost:5207
+
+GET {{ProofCare.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
